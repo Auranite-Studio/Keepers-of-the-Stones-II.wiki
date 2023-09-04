@@ -1,2 +1,6 @@
 ## Welcome to the Keepers-of-the-Stones-2 wiki!
 Keepers of the Stones II is a mod that was created as a continuation of the original version of the Keepers of the Stones mod. It adds 48 new element stones that can be used to improve the character's characteristics and abilities. At the same time, the second version of the mod also improves the mechanics of combat, adding many new features and capabilities. For example, players can now use stones not only for attack, but also for defense, healing, and even for time management. In addition, it is now possible to create your own combinations by combining various elements. In addition, the leveling and crafting systems have been improved in Keepers of the Stones II, which makes the game even more interesting and exciting. Overall, Keepers of the Stones II is a great update to the original mod and offers many new features for players who want to diversify their gaming experience.
+## Start of use
+When you enter the game, you get one of the 48 stones, which you can activate with the right mouse button.
+When the stone is activated, you can use the weapons and abilities of the elements (R key). To deactivate the stone, you need to press the U key.  
+After activation, you will have 10 minutes to use its power, then the stone will switch to recharge mode, which will take 5 minutes.
