@@ -7,4 +7,6 @@ The element of fire has three abilities:
 
 - Jet flight uses 5 power points and allows the fire master to take off
 
-![2023-10-06_11 46 53](https://github.com/Environment-Studios-Official/Keepers-of-the-Stones-2/assets/69478092/d9f82aa2-48a3-43b5-9056-2c19e5feabbc)
+![2023-12-03_22 48 40](https://github.com/Environment-Studios-Official/Keepers-of-the-Stones-2/assets/69478092/9177b674-86e6-4703-8da0-81675c186f01)
+
+![2023-12-03_22 49 03](https://github.com/Environment-Studios-Official/Keepers-of-the-Stones-2/assets/69478092/895e443d-15d7-4be4-a8bc-fff25af5f244)
